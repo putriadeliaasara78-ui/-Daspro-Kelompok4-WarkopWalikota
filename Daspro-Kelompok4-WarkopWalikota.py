@@ -20,8 +20,8 @@ riwayat_struk = []
 total_pendapatan = 0
 
 # ANGGOTA 1 - Fungsi Menu & Validasi Stok
-# Pembuat: [Nama Panggilan Anggota 1]
-def anggota1_proses_pesanan():
+# Pembuat: Moh. Khalifa Irwan
+def khalifa_proses_pesanan():
     # Tampilkan menu dulu
     print("\n===== MENU WARKOP WALIKOTA =====")
     i = 0
@@ -75,8 +75,8 @@ def anggota1_proses_pesanan():
     return pesanan_kode, pesanan_jumlah
 
 # ANGGOTA 2 - Fungsi Diskon & Biaya Varian Kelompok 4
-# Pembuat: [Nama Panggilan Anggota 2]
-def anggota2_hitung_diskon_biaya(subtotal, total_porsi):
+# Pembuat: Salman Alfarizy
+def Salman_hitung_diskon_biaya(subtotal, total_porsi):
     diskon = 0
     keterangan_diskon = "Tidak ada diskon"
 
@@ -95,8 +95,8 @@ def anggota2_hitung_diskon_biaya(subtotal, total_porsi):
     return diskon, keterangan_diskon, biaya_layanan, keterangan_biaya
 
 # ANGGOTA 3 - Fungsi Validasi String Voucher Kelompok 4
-# Pembuat: [Nama Panggilan Anggota 3]
-def anggota3_cek_voucher(kode_voucher):
+# Pembuat: Putri Adelia Asara
+def Adelia_cek_voucher(kode_voucher):
     # Aturan: panjang tepat 9, huruf ke-1 dan terakhir wajib vokal
     if len(kode_voucher) != 9:
         return False
@@ -122,8 +122,8 @@ def anggota3_cek_voucher(kode_voucher):
         return False
 
 # ANGGOTA 4 - Fungsi Struk & File I/O Laporan
-# Pembuat: [Nama Panggilan Anggota 4]
-def anggota4_laporan_harian(nama_pelanggan, pesanan_kode, pesanan_jumlah, subtotal, diskon, ket_diskon, potongan_voucher, biaya_layanan, ket_biaya, total_bayar):
+# Pembuat: Rahmat Hidayat
+def Rahmat_laporan_harian(nama_pelanggan, pesanan_kode, pesanan_jumlah, subtotal, diskon, ket_diskon, potongan_voucher, biaya_layanan, ket_biaya, total_bayar):
     global total_pendapatan
     print("\n========== STRUK WARKOP WALIKOTA ==========")
     print("Pelanggan: " + nama_pelanggan)
