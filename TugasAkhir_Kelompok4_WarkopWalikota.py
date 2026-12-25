@@ -90,3 +90,31 @@ Salman membuat fungsi aturan biaya layanan
 ‎        biaya_layanan = 0
 ‎        keterangan_biaya = "Biaya Layanan GRATIS (porsi >= 5)"
 return diskon, keterangan_diskon, biaya_layanan, keterangan_biaya
+
+ANGGOTA 3 - Fungsi Validasi String Voucher Kelompok 4
+Pembuat: Putri Adelia Asara
+def Adelia_cek_voucher(kode_voucher):
+    Aturan: panjang tepat 9, huruf ke-1 dan terakhir wajib vokal
+    if len(kode_voucher) != 9:
+        return False
+
+    huruf_pertama = kode_voucher[0]
+    huruf_terakhir = kode_voucher[8]
+    vokal = "AIUEO"
+
+    cek_pertama = False
+    cek_terakhir = False
+
+    k = 0
+    while k < len(vokal):
+        if huruf_pertama == vokal[k]:
+            cek_pertama = True
+        if huruf_terakhir == vokal[k]:
+            cek_terakhir = True
+        k = k + 1
+
+    if cek_pertama == True and cek_terakhir == True:
+        return True
+    else:
+        return False
+
