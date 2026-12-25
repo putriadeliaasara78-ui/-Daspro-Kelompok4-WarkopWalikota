@@ -66,4 +66,10 @@ Khalifa mrmbuat List pesanan pelanggan ini (paralel)
         if jumlah > stok_menu[idx]:
             print("Stok tidak cukup! Sisa stok: " + str(stok_menu[idx]))
             continue
+Khalifa membuat Kurangi stok real-time + simpan pesanan
+        stok_menu[idx] = stok_menu[idx] - jumlah
+        pesanan_kode.append(idx)
+        pesanan_jumlah.append(jumlah)
+        print("Ditambahkan: " + nama_menu[idx] + " x " + str(jumlah))
 
+    return pesanan_kode, pesanan_jumlah
