@@ -37,3 +37,20 @@ Khalifa mrmbuat List pesanan pelanggan ini (paralel)
         pilih = input("\nPilih kode menu (0 = selesai): ")
         if pilih == "0":
             break
+
+  Khalifa membuat Cek kode valid atau tidak
+        idx = -1
+        j = 0
+        while j < len(kode_menu):
+            if pilih == str(kode_menu[j]):
+                idx = j
+            j = j + 1
+
+        if idx == -1:
+            print("Kode tidak ada! Coba lagi.")
+            continue
+
+        
+        if jumlah > stok_menu[idx]:
+            print("Stok tidak cukup! Sisa stok: " + str(stok_menu[idx]))
+            continue
