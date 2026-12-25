@@ -14,3 +14,7 @@ nama_menu = ["Kopi Susu Gula Aren", "Es Teh Tarik", "Pisang Epe Cokelat Keju", "
 kategori_menu = ["Minuman Dingin", "Minuman Dingin", "Makanan", "Makanan"]
 harga_menu = [15000, 12000, 18000, 10000]
 stok_menu = [10, 8, 5, 12]
+
+Adelia membuat riwayat transaksi harian
+riwayat_struk = []
+total_pendapatan = 0
