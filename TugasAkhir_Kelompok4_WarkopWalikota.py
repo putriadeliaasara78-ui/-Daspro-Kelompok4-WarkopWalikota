@@ -53,3 +53,17 @@ Khalifa mrmbuat List pesanan pelanggan ini (paralel)
         
         jumlah_str = input("jumlah porsi" + nama_memu[idx] + ": ")
 
+        khalifa membuat Validasi angka sederhana (tanpa try-except)
+        if jumlah_str == "" or jumlah_str.isdigit() == False:
+            print("Jumlah harus angka!")
+            continue
+
+        jumlah = int(jumlah_str)
+        if jumlah <= 0:
+            print("Jumlah harus lebih dari 0!")
+            continue
+
+        if jumlah > stok_menu[idx]:
+            print("Stok tidak cukup! Sisa stok: " + str(stok_menu[idx]))
+            continue
+
