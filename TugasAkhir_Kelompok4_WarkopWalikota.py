@@ -73,3 +73,9 @@ Khalifa membuat Kurangi stok real-time + simpan pesanan
         print("Ditambahkan: " + nama_menu[idx] + " x " + str(jumlah))
 
     return pesanan_kode, pesanan_jumlah
+
+‎Salman membuat Fungsi Diskon & Biaya Varian Kelompok 4
+‎# Pembuat: Salman Alfarizy
+‎def Salman_hitung_diskon_biaya(subtotal, total_porsi):
+‎    diskon = 0
+‎    keterangan_diskon = "Tidak ada diskon"
