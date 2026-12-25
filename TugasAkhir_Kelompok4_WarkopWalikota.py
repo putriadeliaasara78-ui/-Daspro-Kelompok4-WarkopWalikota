@@ -190,3 +190,5 @@ def main():
                 subtotal = subtotal + (harga_menu[idx] * pesanan_jumlah[p])
                 total_porsi = total_porsi + pesanan_jumlah[p]
                 p = p + 1
+                #rahmat hidayat - Hitung diskon & biaya
+            diskon, ket_diskon, biaya_layanan, ket_biaya = anggota2_hitung_diskon_biaya(subtotal, total_porsi)
