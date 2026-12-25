@@ -83,3 +83,9 @@ Salman membuat fungsi Gratis 1 Jalangkote jika subtotal > 60000
 ‎    if subtotal > 60000:
 ‎        diskon = 10000
 ‎        keterangan_diskon = "Gratis 1 Jalangkote (Rp 10.000)"
+Salman membuat fungsi aturan biaya layanan 
+‎    biaya_layanan = 3000
+‎    keterangan_biaya = "Biaya Layanan Rp 3.000"
+‎    if total_porsi >= 5:
+‎        biaya_layanan = 0
+‎        keterangan_biaya = "Biaya Layanan GRATIS (porsi >= 5)"
