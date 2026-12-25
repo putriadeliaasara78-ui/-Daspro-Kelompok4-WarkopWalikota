@@ -75,7 +75,11 @@ Khalifa membuat Kurangi stok real-time + simpan pesanan
     return pesanan_kode, pesanan_jumlah
 
 ‎Salman membuat Fungsi Diskon & Biaya Varian Kelompok 4
-‎# Pembuat: Salman Alfarizy
+‎Pembuat: Salman Alfarizy
 ‎def Salman_hitung_diskon_biaya(subtotal, total_porsi):
 ‎    diskon = 0
 ‎    keterangan_diskon = "Tidak ada diskon"
+Salman membuat fungsi Gratis 1 Jalangkote jika subtotal > 60000
+‎    if subtotal > 60000:
+‎        diskon = 10000
+‎        keterangan_diskon = "Gratis 1 Jalangkote (Rp 10.000)"
