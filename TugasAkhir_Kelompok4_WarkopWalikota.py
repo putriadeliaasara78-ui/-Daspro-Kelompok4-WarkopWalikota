@@ -28,3 +28,12 @@ def khalifa_proses_pesanan():
         print(str(kode_menu[i]) + ". " + nama_menu[i] + " | " + kategori_menu[i] + " | Rp " + str(harga_menu[i]) + " | Stok: " + str(stok_menu[i]))
         i = i + 1
     print("0. Selesai Pesan")
+
+Khalifa mrmbuat List pesanan pelanggan ini (paralel)
+    pesanan_kode = []
+    pesanan_jumlah = []
+
+    while True:
+        pilih = input("\nPilih kode menu (0 = selesai): ")
+        if pilih == "0":
+            break
