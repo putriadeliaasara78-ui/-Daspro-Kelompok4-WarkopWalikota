@@ -51,6 +51,5 @@ Khalifa mrmbuat List pesanan pelanggan ini (paralel)
             continue
 
         
-        if jumlah > stok_menu[idx]:
-            print("Stok tidak cukup! Sisa stok: " + str(stok_menu[idx]))
-            continue
+        jumlah_str = input("jumlah porsi" + nama_memu[idx] + ": ")
+
