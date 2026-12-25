@@ -18,3 +18,13 @@ stok_menu = [10, 8, 5, 12]
 Adelia membuat riwayat transaksi harian
 riwayat_struk = []
 total_pendapatan = 0
+
+Pembuat: Moh. Khalifa Irwan
+def khalifa_proses_pesanan():
+    # Tampilkan menu dulu
+    print("\n===== MENU WARKOP WALIKOTA =====")
+    i = 0
+    while i < len(kode_menu):
+        print(str(kode_menu[i]) + ". " + nama_menu[i] + " | " + kategori_menu[i] + " | Rp " + str(harga_menu[i]) + " | Stok: " + str(stok_menu[i]))
+        i = i + 1
+    print("0. Selesai Pesan")
