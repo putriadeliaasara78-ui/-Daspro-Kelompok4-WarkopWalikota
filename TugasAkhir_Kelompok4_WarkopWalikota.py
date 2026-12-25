@@ -148,3 +148,11 @@ def Rahmat_laporan_harian(nama_pelanggan, pesanan_kode, pesanan_jumlah, subtotal
 
     riwayat_struk.append(teks_struk)
     total_pendapatan = total_pendapatan + total_bayar
+#rahmat hidayat - Simpan ke file (mode 'a')
+    teks_struk = "Pelanggan: " + nama_pelanggan + " | Total: Rp " + str(total_bayar) + "\n"
+    file_laporan = open("laporan_warkop_walikota.txt", "a")
+    file_laporan.write(teks_struk)
+    file_laporan.close()
+
+    riwayat_struk.append(teks_struk)
+    total_pendapatan = total_pendapatan + total_bayar
