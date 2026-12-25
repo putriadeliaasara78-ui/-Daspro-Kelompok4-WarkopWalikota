@@ -181,3 +181,12 @@ def main():
             if len(pesanan_kode) == 0:
                 print("Tidak ada pesanan, kembali ke menu utama.")
                 continue
+                #rahmat hidayat - Hitung subtotal & total porsi
+            subtotal = 0
+            total_porsi = 0
+            p = 0
+            while p < len(pesanan_kode):
+                idx = pesanan_kode[p]
+                subtotal = subtotal + (harga_menu[idx] * pesanan_jumlah[p])
+                total_porsi = total_porsi + pesanan_jumlah[p]
+                p = p + 1
