@@ -187,6 +187,48 @@ def main():
             p = 0
             while p < len(pesanan_kode):
                 idx = pesanan_kode[p]
+                #rahmat hidayat - Cek voucher
+            kode_voucher = input("Masukkan kode voucher (Enter jika tidak ada): ")
+            potongan_voucher = 0
+            if kode_voucher != "":
+                valid = anggota3_cek_voucher(kode_voucher)
+                if valid == True:
+                    potongan_voucher = 5000
+                    print("Voucher VALID! Potongan Rp 5.000")
+                else:
+                    print("Voucher TIDAK VALID! Syarat: 9 char, huruf pertama & terakhir vokal.")
+                    print("Contoh valid: A1234567U / EXXXXXXXO")
+
+            total_bayar = subtotal - diskon - potongan_voucher + biaya_layanan
+
+            anggota4_laporan_harian(nama, pesanan_kode, pesanan_jumlah, subtotal, diskon, ket_diskon, potongan_voucher, biaya_layanan, ket_biaya, total_bayar)
+
+        elif pilihan == "3":
+            print("\n--- SISA STOK ---")
+            s = 0
+            while s < len(kode_menu):
+                print(nama_menu[s] + " : " + str(stok_menu[s]) + " porsi")
+                s = s + 1
+
+        elif pilihan == "4":
+            print("\n===== TUTUP KASIR - LAPORAN HARIAN =====")
+            print("Total Pendapatan Hari Ini: Rp " + str(total_pendapatan))
+            print("--- Isi file laporan_warkop_walikota.txt ---")
+            file_baca = open("laporan_warkop_walikota.txt", "a")
+            file_baca.close()
+            file_baca = open("laporan_warkop_walikota.txt", "r")
+            isi = file_baca.read()
+            print(isi)
+            file_baca.close()
+            print("Terima kasih, shift selesai!")
+
+        elif pilihan == "5":
+            print("Keluar dari program. Sampai jumpa!")
+            break
+        else:
+            print("Pilihan tidak valid!")
+
+main()
                 subtotal = subtotal + (harga_menu[idx] * pesanan_jumlah[p])
                 total_porsi = total_porsi + pesanan_jumlah[p]
                 p = p + 1
