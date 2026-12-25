@@ -89,3 +89,4 @@ Salman membuat fungsi aturan biaya layanan
 ‎    if total_porsi >= 5:
 ‎        biaya_layanan = 0
 ‎        keterangan_biaya = "Biaya Layanan GRATIS (porsi >= 5)"
+return diskon, keterangan_diskon, biaya_layanan, keterangan_biaya
