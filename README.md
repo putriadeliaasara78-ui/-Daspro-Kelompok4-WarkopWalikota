@@ -27,7 +27,7 @@ Data menu dan program utama `main()` menghubungkan seluruh fungsi di atas.
 
 1. Clone repositori ini, lalu masuk ke foldernya:
    ```bash
-   git clone https://github.com/[username]/[nama-repo].git
+   git clone https://github.com/[username]/ Daspro-Kelompok4-WarkopWalikota.git
    cd [nama-repo]
    ```
 2. Jalankan program:
