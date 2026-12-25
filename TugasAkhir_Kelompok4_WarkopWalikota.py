@@ -140,6 +140,7 @@ def Rahmat_laporan_harian(nama_pelanggan, pesanan_kode, pesanan_jumlah, subtotal
     print("Biaya             : +Rp " + str(biaya_layanan) + " (" + ket_biaya + ")")
     print("TOTAL BAYAR       : Rp " + str(total_bayar))
     print("============================================")
+    
 #rahmat hidaya - Simpan ke file (mode 'a')
     teks_struk = "Pelanggan: " + nama_pelanggan + " | Total: Rp " + str(total_bayar) + "\n"
     file_laporan = open("laporan_warkop_walikota.txt", "a")
@@ -148,11 +149,35 @@ def Rahmat_laporan_harian(nama_pelanggan, pesanan_kode, pesanan_jumlah, subtotal
 
     riwayat_struk.append(teks_struk)
     total_pendapatan = total_pendapatan + total_bayar
-#rahmat hidayat - Simpan ke file (mode 'a')
-    teks_struk = "Pelanggan: " + nama_pelanggan + " | Total: Rp " + str(total_bayar) + "\n"
-    file_laporan = open("laporan_warkop_walikota.txt", "a")
-    file_laporan.write(teks_struk)
-    file_laporan.close()
 
-    riwayat_struk.append(teks_struk)
-    total_pendapatan = total_pendapatan + total_bayar
+#rahmat hidayat - PROGRAM UTAMA - MENU
+def main():
+    print("SELAMAT DATANG DI WARKOP WALIKOTA - KELOMPOK 4")
+
+    while True:
+        print("\n===== MENU UTAMA =====")
+        print("1. Lihat Menu")
+        print("2. Pesan / Transaksi Baru")
+        print("3. Lihat Sisa Stok")
+        print("4. TUTUP KASIR (Lihat Laporan Harian)")
+        print("5. Keluar")
+        pilihan = input("Pilih menu (1-5): ")
+
+        if pilihan == "1":
+            k = 0
+            print("\n--- DAFTAR MENU ---")
+            while k < len(kode_menu):
+                print(str(kode_menu[k]) + ". " + nama_menu[k] + " - Rp " + str(harga_menu[k]) + " - Stok " + str(stok_menu[k]))
+                k = k + 1
+
+        elif pilihan == "2":
+            nama = input("\nNama pelanggan: ")
+            if nama == "":
+                print("Nama tidak boleh kosong!")
+                continue
+
+            pesanan_kode, pesanan_jumlah = anggota1_proses_pesanan()
+
+            if len(pesanan_kode) == 0:
+                print("Tidak ada pesanan, kembali ke menu utama.")
+                continue
