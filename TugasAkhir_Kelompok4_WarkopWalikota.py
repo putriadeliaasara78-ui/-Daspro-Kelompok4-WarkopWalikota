@@ -117,7 +117,7 @@ def Adelia_cek_voucher(kode_voucher):
         return True
     else:
         return False
-rahmat hidayat - Fungsi Struk & File I/O Laporan
+#rahmat hidayat - Fungsi Struk & File I/O Laporan
 # Pembuat: Rahmat Hidayat
 def Rahmat_laporan_harian(nama_pelanggan, pesanan_kode, pesanan_jumlah, subtotal, diskon, ket_diskon, potongan_voucher, biaya_layanan, ket_biaya, total_bayar):
     global total_pendapatan
@@ -140,3 +140,11 @@ def Rahmat_laporan_harian(nama_pelanggan, pesanan_kode, pesanan_jumlah, subtotal
     print("Biaya             : +Rp " + str(biaya_layanan) + " (" + ket_biaya + ")")
     print("TOTAL BAYAR       : Rp " + str(total_bayar))
     print("============================================")
+#rahmat hidaya - Simpan ke file (mode 'a')
+    teks_struk = "Pelanggan: " + nama_pelanggan + " | Total: Rp " + str(total_bayar) + "\n"
+    file_laporan = open("laporan_warkop_walikota.txt", "a")
+    file_laporan.write(teks_struk)
+    file_laporan.close()
+
+    riwayat_struk.append(teks_struk)
+    total_pendapatan = total_pendapatan + total_bayar
